@@ -258,4 +258,4 @@ After the audit, the Coffer team found that the Glamsterdam gas rules would let 
 
 ## Licence
 
-The code in this repository is licensed under the Business Source License 1.1, see `LICENSE`. Until 2030-09-01 it may be copied, modified, redistributed and used for anything except production use, and production use needs a licence from Blockroad d.o.o. On that date the code becomes available under the MIT licence.
+The code in this repository is licensed under the MIT licence, see `LICENSE`. This covers every earlier version in the repository's history and the contracts deployed from them, including copies whose files still carry the old Business Source License header.

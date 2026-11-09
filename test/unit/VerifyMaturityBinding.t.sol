@@ -1,4 +1,4 @@
-//SPDX-License-Identifier: BUSL-1.1
+//SPDX-License-Identifier: MIT
 pragma solidity 0.8.34;
 
 // Durable regression for the offer-path maturity collapse and its listing-path sibling.

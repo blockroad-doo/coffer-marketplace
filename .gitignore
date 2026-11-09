@@ -21,3 +21,5 @@ ai_audit.md
 
 # Claude Code
 .claude/
+
+script/DeployCofferMarketplaceMainnet.s.sol
